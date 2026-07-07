@@ -1,0 +1,2493 @@
+{
+  "metadata": {
+    "timestamp": "2026-05-29T19:45:32.088238",
+    "config": {
+      "top_k": 5,
+      "embedding_model": "BAAI/bge-small-zh-v1.5",
+      "llm_model": "glm-4-flash"
+    },
+    "testset_size": 40,
+    "metrics_run": [
+      "retrieval",
+      "generation",
+      "e2e",
+      "latency"
+    ]
+  },
+  "per_query_results": [
+    {
+      "id": "q001",
+      "query": "宫保鸡丁怎么做",
+      "category": "simple_lookup",
+      "error": null,
+      "retrieved_doc_names": [
+        "宫保鸡丁",
+        "鸡蛋羹"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "latency_ms": 72.9
+      },
+      "answer": "## 🥘 菜品介绍\n宫保鸡丁是一道经典的川菜，以其鲜、香、辣、麻、甜、酸、咸等多种口味特点著称。这道菜难度适中，需要一定的烹饪技巧，但制作完成后，其色香味俱佳，是家庭聚餐或宴请宾客的佳肴。\n\n## 🛒 所需食材\n- 手枪腿（或鸡胸脯肉）1支（约350g）\n- 大葱1根（约180g）\n- 干辣椒（或二荆条）10g（约4支）\n- 熟花生150g\n- 生抽酱油10g\n- 香醋5g\n- 白糖2g\n- 料酒15g\n- 盐2g\n- 鸡精2g\n- 淀粉15g\n- 植物油20g\n- 芝麻油10g\n- 可选配料：莴笋约250g，油泼辣子5g\n\n## 👨‍🍳 制作步骤\n### 简易版本\n1. **准备鸡肉**：手枪腿去骨，鸡肉面用刀背拍打，切条后切至1.5cm见方肉丁，泡于清水10分钟，捞出控干备用。\n2. **葱姜水**：大葱葱绿与姜片5g于碗中，倒入50g开水备用；葱白切1.5cm圆粒备用；花生放入微波炉高火5分钟焙干备用。\n3. **腌制鸡丁**：鸡丁中加入盐2g，老抽酱油5g，料酒15g，淀粉15g搅拌均匀，至微微发干；缓慢加入部分葱姜水，搅拌鸡丁至粘手；保鲜膜密封，放入冰箱腌制1小时。\n4. **炒干辣椒**：干辣椒切段；起锅，大火烧热转小火；放入干辣椒焙干至微微发糊，捞起备用；花椒焙干至有香味，捞起备用。\n5. **炒鸡丁**：转大火，倒入20g植物油，7成热下入鸡丁，煎至上面开始发白，用锅铲翻面，煎30s后翻炒均匀。\n6. **焖煮**：下入葱粒翻炒，加入余下葱姜水不够100g再加一点清水（务必是热水）；盖上锅盖，转中小火焖2分钟。\n7. **调味**：转大火，下入熟花生，干辣椒和花椒；加入鸡精2g，香醋5g，白糖2g，翻炒均匀。\n8. **勾芡**：淀粉10g加50g清水调成水淀粉，加入锅中，翻炒均匀，收汁到自己想要的浓度。\n9. **出锅**：关火，淋入芝麻油10g，即可出锅。\n\n### 稍加复杂版本\n1. **准备莴笋**：莴笋去皮切至1cm见方的小块，备用；二荆条切成1cm长段。\n2. **炒花生**：中火，倒入20g植物油，放入生花生翻炒至其表面微微焦糊，捞起花生但是油留在锅内。\n3. **炒鸡丁**：继续加热，7成热下入鸡丁，放入豆瓣酱，翻炒大概1分钟。\n4. **炒莴笋**：加入备好的莴笋丁，继续翻炒1分钟。\n5. **焖煮**：下入葱粒翻炒，加入余下葱姜水不够100g再加一点清水（务必是热水）；加入二荆条段；盖上锅盖，转中小火焖2分钟。\n6. **调味**：转大火，下入先前捞起来备用的花生，花椒；加入鸡精2g，香醋5g，白糖2g，翻炒均匀。\n7. **勾芡**：淀粉10g加50g清水调成水淀粉，加入锅中，翻炒均匀，收汁到自己想要的浓度。\n8. **出锅**：关火，淋入芝麻油10g与油泼辣子5g再翻炒10s，即可出锅。\n\n## 💡 制作技巧\n- 鸡肉选择手枪腿或鸡胸脯肉，肉质较为紧实，口感好。\n- 腌制鸡丁时，加入葱姜水可以使鸡肉更加鲜嫩。\n- 炒干辣椒和花椒时，注意火候，避免炒糊。\n- 勾芡时，淀粉与水的比例要适中，以免过于浓稠或太稀。\n- 根据个人口味，可以适量调整辣椒和花椒的用量。",
+      "latency_ms": 205539.7,
+      "generation": {
+        "faithfulness": 0.8462,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 1.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q002",
+      "query": "红烧肉的做法",
+      "category": "simple_lookup",
+      "error": "The read operation timed out",
+      "retrieved_doc_names": [
+        "简易红烧肉",
+        "鸡蛋羹",
+        "南派红烧肉"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.5855700749881525,
+        "precision": 0.6666666666666666,
+        "recall": 0.5,
+        "latency_ms": 14.7
+      }
+    },
+    {
+      "id": "q003",
+      "query": "清蒸鲈鱼需要什么食材",
+      "category": "simple_lookup",
+      "error": null,
+      "retrieved_doc_names": [
+        "清蒸鲈鱼",
+        "鸡蛋羹"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "latency_ms": 11.9
+      },
+      "answer": "## 🥘 菜品介绍\n清蒸鲈鱼是一道简单却极具风味的家常菜，以其鲜美的口感和简单的烹饪方法深受喜爱。这道菜难度适中，主要考验火候的掌握和对食材的处理。\n\n## 🛒 所需食材\n- 鲈鱼 一条（约500克）\n- 香葱 三根\n- 姜 一块\n- 食用油 10-15ml\n- 蒸鱼豉油 10-15ml\n- 料酒 10-15ml\n- 食用盐 5-10g\n\n## 👨‍🍳 制作步骤\n1. **准备葱姜**：将姜切片切丝，香葱的葱白切段，葱绿切丝，切丝后放入冷水浸泡备用。\n2. **处理鲈鱼**：鲈鱼处理好后洗净，用厨房纸擦干，两面分别划几刀，用盐洗掉鱼身的粘液，并用10g盐抹遍鱼身的内外，腌制10分钟以上。\n3. **改刀和摆盘**：按照食谱中的图片进行改刀，让鲈鱼立起来蒸，均匀受热，同时吃起来更加方便，无需翻面。\n4. **填充葱姜**：鱼肚内塞上姜和葱白，鱼身也撒上姜和葱白，量为备用的一半。\n5. **蒸鱼**：将蒸鱼的碟子用筷子将鱼跟碟子隔开蒸，水烧热感觉到水温后放入鱼，大火清蒸10分钟。\n6. **装盘**：蒸好的鱼，用干净的盘子装起来并去除身上的姜蒜。\n7. **浇豉油**：鱼身浇上15ml蒸鱼豉油。\n8. **撒葱姜**：鱼身重新撒上姜和葱丝。\n9. **热油淋鱼**：锅内加上10ml食用油并烧热，将食用油淋至鱼身即可出菜。\n\n## 💡 制作技巧\n- 掌握火候是关键，大火蒸鱼一般是10分钟内较佳，太久会导致鱼肉太老，太短则可能导致部分鱼肉没熟。\n- 蒸鱼时用筷子隔开装鱼的盘子，可以避免鱼在蒸的过程中将水滴到盘子，减少腥味，同时让鱼均匀受热。",
+      "latency_ms": 300569.2,
+      "generation": {
+        "faithfulness": 0.9167,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 1.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q004",
+      "query": "西红柿炒鸡蛋的步骤",
+      "category": "simple_lookup",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "西红柿炒鸡蛋",
+        "西葫芦炒鸡蛋",
+        "西红柿鸡蛋汤"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "precision": 0.25,
+        "recall": 1.0,
+        "latency_ms": 17.4
+      },
+      "answer": "## 🥘 菜品介绍\n西红柿炒鸡蛋是一道简单易做、美味可口的家常菜。这道菜色泽鲜艳，口感丰富，是很多人学习烹饪时的入门菜。制作难度低，适合新手尝试。\n\n## 🛒 所需食材\n- 西红柿：1个（约180g）\n- 鸡蛋：1.5个\n- 食用油：4ml\n- 盐：1.5-2g\n- 糖：可选\n- 葱花：可选\n\n## 👨‍🍳 制作步骤\n1. **准备材料**：西红柿洗净，切成边长不超过4cm的小块；鸡蛋打入碗中，加入1g盐，搅匀。\n2. **热锅加油**：在锅中加入食用油，油热后倒入鸡蛋液。\n3. **炒鸡蛋**：翻炒至鸡蛋结为固体且颜色微微发黄，即为半熟鸡蛋，关火盛出。\n4. **炒西红柿**：重新开火，加入西红柿块，锅铲拍打并翻炒20秒，或至西红柿软烂。\n5. **加入鸡蛋**：将半熟鸡蛋倒回锅中，翻炒均匀。\n6. **调味**：加入剩余的盐、糖（可选）、葱花（可选），翻炒均匀。\n7. **出锅**：关火，将西红柿炒鸡蛋盛出装盘。\n\n## 💡 制作技巧\n- 鸡蛋液中加入少许醋可以去除腥味，使鸡蛋更蓬松。\n- 炒西红柿时，可以加入番茄酱和清水增加汤汁。\n- 根据个人口味，可以适当调整盐和糖的用量。",
+      "latency_ms": 190092.4,
+      "generation": {
+        "faithfulness": 0.8889,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 1.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q005",
+      "query": "地三鲜怎么炒",
+      "category": "simple_lookup",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "地三鲜",
+        "炒馍",
+        "陕北熬豆角"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "precision": 0.25,
+        "recall": 1.0,
+        "latency_ms": 11.3
+      },
+      "answer": "## 🥘 菜品介绍\n地三鲜是一道经典的中式素菜，以其鲜美的口感和简单的做法深受欢迎。这道菜以茄子、土豆和尖椒为主要食材，通过煎炸和炒制，使三种蔬菜的口感和味道相互融合，既下饭又健康。\n\n## 🛒 所需食材\n- 茄子 100g\n- 土豆 150g\n- 尖椒 3-4 个\n- 葱 3g\n- 姜 10g\n- 蒜 10g\n- 豆瓣酱 20ml\n- 生抽 10ml\n- 盐 8g\n- 糖 10g\n- 淀粉 20g\n\n## 👨‍🍳 制作步骤\n1. **准备食材**：将茄子、土豆、尖椒洗净，分别切成15g的小块。葱切成0.5cm的小段，蒜剁碎，姜切沫。\n2. **煎炸土豆**：热锅加入25ml油，油热后加入土豆块，煎炸大约3分钟，待其表面呈现金黄色，约8分熟时捞出备用。\n3. **煎炸茄子**：锅中留油，加入茄子块，煎炸大约40秒，待其表面呈现金黄色，约7分熟时捞出备用。\n4. **炒制**：锅中留少量油，加入葱、姜、蒜炒香，再加入豆瓣酱、生抽、盐、糖翻炒均匀。\n5. **加入蔬菜**：将煎炸好的土豆和茄子块加入锅中，再加入尖椒块，翻炒1分钟。\n6. **调味勾芡**：加入蒜继续翻炒，然后加入200ml水和20g淀粉，待水开后，汤减少一半时，关火盛盘。\n\n## 💡 制作技巧\n- 土豆和茄子在煎炸时，注意火候，不要煎炸过度，以免口感变硬。\n- 豆瓣酱的用量可以根据个人口味调整，喜欢辣味可以适量增加。\n- 翻炒时要均匀，确保所有食材都受到热力均匀作用，使味道更加融合。",
+      "latency_ms": 247411.1,
+      "generation": {
+        "faithfulness": 0.9231,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 1.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": true
+        }
+      }
+    },
+    {
+      "id": "q006",
+      "query": "可乐鸡翅怎么做",
+      "category": "simple_lookup",
+      "error": null,
+      "retrieved_doc_names": [
+        "可乐鸡翅",
+        "鸡蛋羹"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "latency_ms": 12.3
+      },
+      "answer": "## 🥘 菜品介绍\n可乐鸡翅是一道色香味俱佳的中式家常菜，以其独特的甜酸口味和鲜美的肉质深受人们喜爱。这道菜的烹饪难度中等，适合有一定烹饪经验的厨友尝试。\n\n## 🛒 所需食材\n- 鸡翅中 10～12 只\n- 可乐 500ml\n- 白糖 10 克\n- 生抽 15 克\n- 老抽 3 克\n- 盐 2 克\n- 生姜 2 片\n- 料酒或啤酒 20 毫升\n- 小葱 1 根\n\n## 👨‍🍳 制作步骤\n1. **焯水去腥**：将鸡翅中放入锅中，加入冷水淹没，放入1片生姜和10～20毫升料酒，大火煮开（约2分钟），撇去浮沫，沥出水分。\n2. **腌制鸡翅**：捞出鸡翅，用刀在两边各划上两口，用约10克生抽腌制10分钟。\n3. **煎鸡翅**：锅重新小火起油，放入剩余的姜片爆香，然后下入腌好的鸡翅，煎至金黄翻面，与姜片一起翻炒4～5下。\n4. **加入可乐**：鸡翅金黄后，倒入可乐没过鸡翅，开大火将锅中可乐煮沸，撇去漂浮的黑色浮沫，加入葱结。\n5. **调味**：加入2克盐、10克白糖、3克生抽调味，可以适当用老抽调底色。\n6. **慢煮**：等到葱结变黄，和姜片一起捞出，转中火继续慢煮可乐鸡翅。\n7. **收汁**：等到可乐呈现挂丝状态，关小火让汁牢牢挂在鸡翅上，出锅，装盘。\n\n## 💡 制作技巧\n- 加入生姜爆香的同时能防止鸡翅粘锅。\n- 最后收汁时勿开过大火，防止味道偏苦。\n- 本菜品偏甜，可根据个人口味调整糖的用量。",
+      "latency_ms": 111987.7,
+      "generation": {
+        "faithfulness": 1.0,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 1.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q007",
+      "query": "麻婆豆腐的做法",
+      "category": "simple_lookup",
+      "error": null,
+      "retrieved_doc_names": [
+        "麻婆豆腐",
+        "鸡蛋羹",
+        "葱煎豆腐"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "latency_ms": 18.0
+      },
+      "answer": "## 🥘 菜品介绍\n麻婆豆腐是一道经典的川菜，以其麻辣鲜香、豆腐嫩滑、肉末酥香而著称。这道菜难度中等，适合有一定烹饪基础的爱好者尝试。\n\n## 🛒 所需食材\n- 内脂豆腐（1盒）\n- 咸鸭蛋（1枚）\n- 五花肉（20-30g）\n- 大蒜（2瓣）\n- 生姜（2片）\n- 小米椒（5根）\n- 香辣酱（5g）\n- 花椒（20颗）\n- 食盐（3g）\n- 酱油（10g）\n\n## 👨‍🍳 制作步骤\n1. **准备材料**：将大蒜、生姜切碎，小米辣切成辣椒圈，五花肉切成肉糜。豆腐用水果刀划成约2.5cm * 3cm大小。\n2. **腌制肉末**：将肉糜中加入一半的食盐和味极鲜酱油，搅拌均匀，备用。\n3. **处理咸鸭蛋**：将咸鸭蛋的蛋黄去除，蛋白捣碎成约2mm * 2mm大小，备用。\n4. **热锅凉油**：在锅中加入10ml - 15ml食用油，等待10秒让油温升高。\n5. **炒香调料**：调小火，放入大蒜、生姜、辣椒圈、花椒、咸鸭蛋、香辣酱翻炒20秒，炒出香味。\n6. **炒肉末**：调中火，放入肉糜，翻炒大约1分钟，肉炒变色。\n7. **加入豆腐**：调小火，放入豆腐，将剩下的食盐、味极鲜酱油均匀洒在豆腐上。\n8. **加水炖煮**：从锅边倒入开水，没过豆腐即可。开大火，水沸腾后立马转入中火，等待大约10分钟。\n9. **收汁出锅**：等到水只剩1/5并且豆腐表面已经入色，关火，盛盘。\n\n## 💡 制作技巧\n- 注意观察，防止糊锅。\n- 豆腐不宜煮太久，以免变得过于软烂。\n- 根据个人口味调整香辣酱和花椒的用量。",
+      "latency_ms": 165891.7,
+      "generation": {
+        "faithfulness": 0.9375,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 1.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q008",
+      "query": "糖醋排骨怎么做",
+      "category": "simple_lookup",
+      "error": null,
+      "retrieved_doc_names": [
+        "糖醋排骨",
+        "鸡蛋羹",
+        "酱排骨"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "latency_ms": 11.5
+      },
+      "answer": "## 🥘 菜品介绍\n糖醋排骨是一道具有代表性的传统名菜，以其独特的酸甜口味深受大众喜爱。这道菜难度较高，需要一定的烹饪技巧，但成品的美味绝对值得尝试。\n\n## 🛒 所需食材\n- 排骨 300 g\n- 白砂糖 30 g\n- 食用油 300–350 ml\n- 生抽 5 ml\n- 蚝油 5 ml\n- 老抽 5 ml\n- 鸡精 2 g\n- 姜片 2 片\n- 芝麻 2 g\n- 番茄酱 10 g\n- 香醋 5 ml\n- 五香粉 2 g\n\n## 👨‍🍳 制作步骤\n1. **焯水**：将排骨与姜片放入冷水中，大火加热至水沸腾、出现大量泡沫后转中火，待水持续沸腾时再转小火焯水 2–3 分钟，捞出备用。用开水反复清洗排骨 2–3 遍，确保彻底去除血沫。\n2. **炸排骨**：在锅中倒入足够量的食用油进行深炸，待油温升至约 170°C 后，下排骨炸制 3–5 分钟，直至表面略呈金黄色，捞出控油。\n3. **炒糖水**：另取干净锅，置于小火上加热 50 ml 热水，加入白砂糖 30 g，轻轻搅拌直至糖完全溶解，并略呈淡黄色。\n4. **炒排骨**：将炸好的排骨倒入炒制糖水的锅中，迅速翻炒 30 秒后，依次加入香醋、生抽、蚝油、鸡精、番茄酱、五香粉，再次翻炒 30 秒，使调料均匀裹覆排骨。\n5. **加水焖煮**：加入开水至刚好没过排骨，大火将锅中液体煮沸后，加入老抽进行上色，并快速收汁。\n6. **装盘**：起锅装盘，撒上芝麻，即可享用。\n\n## 💡 制作技巧\n- 炸排骨时可根据实际情况轻撒少量干淀粉于排骨表面，以提升酥脆口感。\n- 焯水时注意火力变化：冷水下锅后先用大火至水沸腾、泡沫丰富，再转中火，最后转小火焯水；焯水后应使用开水清洗，避免因温差过大导致肉质变柴。\n- 步骤四的关键在于确保白糖完全溶解，无须过分依赖颜色变化判断。\n- 收汁时应快速翻炒，使排骨均匀裹上调料，避免长时间煮炖造成口感损失。",
+      "latency_ms": 256910.3,
+      "generation": {
+        "faithfulness": 1.0,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 1.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q009",
+      "query": "水煮鱼的做法是什么",
+      "category": "simple_lookup",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "水煮鱼",
+        "红烧鲤鱼",
+        "红烧鱼"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "precision": 0.25,
+        "recall": 1.0,
+        "latency_ms": 13.7
+      },
+      "answer": "## 🥘 菜品介绍\n水煮鱼是一道经典的中式菜肴，以其麻辣鲜香、鱼肉嫩滑、蔬菜脆嫩而著称。这道菜难度中等，需要一定的烹饪技巧，适合有一定烹饪经验的爱好者尝试。\n\n## 🛒 所需食材\n- 巴沙鱼 500g\n- 蔬菜（如土豆片、豆芽、花菜、生菜等）300g-500g\n- 红油豆瓣酱 40g\n- 豆豉 10g（可选）\n- 藤椒油 10ml\n- 菜籽油 25ml\n- 白胡椒粉 3g\n- 大蒜 2瓣\n- 盐 5g\n- 糖 2g\n\n## 👨‍🍳 制作步骤\n1. **准备巴沙鱼**：将巴沙鱼从冷冻柜取出，室温自然解冻5小时，然后切成薄片，约5cm长，3cm宽。\n2. **腌制鱼片**：将切好的鱼片放入大不锈钢碗中，加入30g豆瓣酱、3g盐、10ml藤椒油、3g白胡椒粉，用手抓匀后加入5ml菜籽油封住口味，常温静置至少30分钟入味。\n3. **备菜**：大蒜切成蒜末。以300g花菜，200g生菜为例，将花菜与生菜洗净。\n4. **焯水与炒菜**：花菜开水锅焯水备用；将生菜洗净晾干，炒熟备用（不用放油）。\n5. **炒豆瓣酱**：热锅冷油（菜籽油20ml），加入10g豆瓣酱，10g豆豉（可选），加入蒜末，中火慢炒。\n6. **汆鱼片**：加入150ml热水，水开后加入腌制好的鱼片，轻轻翻动让鱼片在水中散开，加入2g盐和2g糖调味。水再次沸腾后即可盛盘。\n7. **盛盘**：先将熟的蔬菜盛至大碗中，然后将热的鱼片盛在蔬菜上面，浇上锅中剩余热汤即可。\n\n## 💡 制作技巧\n- 切鱼片时，可以垂直于鱼片长条的方向先剁成5cm的鱼块，然后翻转90度斜着撇成薄片，这样鱼片更嫩滑。\n- 腌制鱼片时，不要用力抓，以免鱼片破碎。\n- 炒豆瓣酱时，火不宜太大，以免炒糊。\n- 汆鱼片时，水开后加入鱼片，轻轻翻动，以免鱼片破碎。\n- 根据个人口味，可以适当调整红油豆瓣酱、盐的用量。",
+      "latency_ms": 483702.5,
+      "generation": {
+        "faithfulness": 0.9091,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 1.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q010",
+      "query": "蛋炒饭怎么做好吃",
+      "category": "simple_lookup",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "蛋炒饭",
+        "蛋包饭",
+        "扬州炒饭"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "precision": 0.25,
+        "recall": 1.0,
+        "latency_ms": 13.1
+      },
+      "answer": "## 蛋炒饭制作指南：简单美味，营养丰富\n\n蛋炒饭是一道经典的中式主食，以其简单快捷、营养丰富而深受喜爱。下面是制作美味蛋炒饭的详细步骤和技巧。\n\n### 所需食材\n- 冷饭（500ml/份）\n- 鸡蛋（1.5个/份）\n- 火腿（2个/份）\n- 黄瓜（30g/份，可选）\n- 胡萝卜（30g/份，可选）\n- 油（12ml/份）\n- 盐（4-6g/份）\n- 胡椒粉（8g/份）\n- 生抽（10ml/份）\n- 香葱（1颗/份）\n- 熟肉（如灯影牛肉丝、午餐肉、腊肠、卤肉等，备选）\n\n### 制作步骤\n1. **准备米饭**：将冷饭用铲子铲成小块，确保米饭粒粒分明。\n2. **准备配料**：火腿、胡萝卜、黄瓜等根据需求切片或切块。如果有熟肉，也准备好。\n3. **分离鸡蛋**：将蛋白和蛋黄分开，分别打入大碗中，各自搅拌均匀。注意不要在这一步加盐。\n4. **炒蛋白**：大火热锅，待油冒烟后放入食用油，放入蛋白，待主体凝固后盛出备用。\n5. **炒蛋黄**：如果油够，则直接放入蛋黄；如果油不够，则需加入食用油并等其升温到大火热锅。\n6. **炒配料**：待蛋黄主体凝固后，将火调至中小火，倒入火腿、熟肉、胡萝卜、黄瓜等备料，翻炒10秒钟（到爆香）。\n7. **加入蛋白和米饭**：重新倒入蛋白，翻炒5秒钟，迅速倒入米饭大火翻炒，确保每一粒饭都裹上鸡蛋。\n8. **捣碎米饭**：在翻炒过程中将米饭的块状捣碎，这一步过程会比较长，待米饭全部捣碎再翻炒均匀。\n9. **调味**：将火调至小火，加盐、胡椒粉、生抽，进一步翻炒均匀。\n10. **加入香葱**：最后倒入香葱再翻炒10秒钟。\n11. **出锅**：关火，将炒饭盛入碗中即可。\n\n### 制作技巧\n- 使用隔夜的冷饭炒饭最佳，没有隔夜饭的同学也可以现煮，但要做到“粒粒分明”的口感就需要炒更久。\n- 炒饭要做到“粒粒分明”其实就是要将饭炒干。为什么要用隔夜的冷饭是因为隔夜已经流失了一定的水分。\n\n### 推荐菜品\n除了蛋炒饭，您还可以尝试以下菜品：\n1. 鸡蛋羹\n2. 蛋包饭\n\n希望这份详细的蛋炒饭制作指南能帮助您在家轻松做出美味佳肴！",
+      "latency_ms": 80311.5,
+      "generation": {
+        "faithfulness": 1.0,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 1.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": true
+        }
+      }
+    },
+    {
+      "id": "q011",
+      "query": "鱼香肉丝的做法",
+      "category": "simple_lookup",
+      "error": null,
+      "retrieved_doc_names": [
+        "香干肉丝",
+        "鸡蛋羹",
+        "鱼香肉丝"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "latency_ms": 13.9
+      },
+      "answer": "## 🥘 菜品介绍\n鱼香肉丝是一道经典的川菜，以其独特的鱼香味和丰富的口感而闻名。这道菜难度较高，需要一定的烹饪技巧，但一旦掌握，其美味绝对值得尝试。\n\n## 🛒 所需食材\n- 里脊肉 200g\n- 胡萝卜 100g\n- 青椒 100g\n- 木耳（干） 5g\n- 生抽 10ml\n- 料酒 5ml\n- 蛋清 1 个\n- 淀粉 10g\n- 醋 15ml\n- 白糖 10g\n- 盐 5g\n- 姜 20g\n- 葱 20g\n- 蒜 2 瓣\n- 豆瓣酱 15g\n\n## 👨‍🍳 制作步骤\n1. **制作腌料和香碗汁**：\n   - 腌料：生抽 5ml、料酒 5ml、淀粉 5g、水 20ml、蛋清 1 个。\n   - 香碗汁：生抽 5ml、醋 15ml、白糖 10 克、盐 1 克、淀粉 5g、水 20ml。\n\n2. **处理原料**：\n   - 将里脊肉切成细丝，用腌料腌制 15-30 分钟。\n   - 木耳泡发后洗净，切成小块。\n   - 青椒洗净，去蒂，切成丝。\n   - 胡萝卜洗净，切成丝，焯水备用。\n   - 姜、蒜切末。\n   - 葱切成小段。\n\n3. **炒熟各种材料**：\n   - 热锅凉油，将腌制好的肉丝快速滑散至变白，盛出备用。\n   - 锅中留底油，加入葱姜蒜和豆瓣酱，炒出红油。\n   - 加入胡萝卜丝，翻炒 20 秒后，放入青椒和木耳，翻炒 2 分钟。\n   - 倒入炒好的肉丝，快速翻炒均匀，注意不要炒超过 20 秒。\n   - 倒入香碗汁，快速翻炒均匀，注意不要炒超过 15 秒。\n\n4. **出锅**：\n   - 关火，将鱼香肉丝盛出装盘。\n\n## 💡 制作技巧\n- 肉丝要切得细且均匀，这样炒出来的肉丝才会更加嫩滑。\n- 腌制肉丝时，加入蛋清可以使肉丝更加嫩滑。\n- 炒菜时火候要掌握好，快速翻炒可以保持肉丝的口感。\n- 鱼香汁的比例要准确，这样才能做出正宗的鱼香味。",
+      "latency_ms": 716835.6,
+      "generation": {
+        "faithfulness": 1.0,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 1.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q012",
+      "query": "酸辣土豆丝怎么做",
+      "category": "simple_lookup",
+      "error": null,
+      "retrieved_doc_names": [
+        "酸辣土豆丝",
+        "鸡蛋羹"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "latency_ms": 10.5
+      },
+      "answer": "## 🥘 菜品介绍\n酸辣土豆丝是一道简单易做的家常菜，色泽光亮，口感酸辣可口，非常适合作为开胃小菜。这道菜的烹饪难度低，适合初学者尝试。\n\n## 🛒 所需食材\n- 土豆 240g\n- 大蒜 4 瓣\n- 青椒 0.5 个\n- 红椒 0.5 个\n- 干辣椒 3 个\n- 葱 1 根\n- 生抽 5ml\n- 陈醋 10ml\n- 盐 2g\n- 食用油 10-15ml\n\n## 👨‍🍳 制作步骤\n1. **准备土豆丝**：将土豆去皮，切成细丝。为了去除多余的淀粉，将土豆丝用清水冲洗干净，然后焯水10秒，沥干备用。\n2. **切配辅料**：将大蒜、干辣椒切小块，青红椒切丝，葱切段。\n3. **爆香**：在锅中加入适量食用油，小火加热至油温升高，放入切好的蒜和干辣椒爆香。\n4. **翻炒**：加入青红椒丝，快速翻炒至断生。\n5. **加入土豆丝**：将焯好水的土豆丝加入锅中，继续翻炒至土豆丝变色。\n6. **调味**：加入生抽、陈醋，翻炒均匀。\n7. **出锅**：最后加入葱段和盐，快速翻炒均匀后即可出锅。\n\n## 💡 制作技巧\n- 清洗土豆丝时，一定要去除多余的淀粉，否则土豆丝容易黏在一起。\n- 加入蒜末和盐后应尽快出锅，以保留蒜香和保持土豆丝的口感。",
+      "latency_ms": 161541.7,
+      "generation": {
+        "faithfulness": 1.0,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 1.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q013",
+      "query": "推荐几个素菜",
+      "category": "category_recommend",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "素炒豆角",
+        "麻婆豆腐",
+        "上汤娃娃菜"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.23463936301137822,
+        "precision": 0.25,
+        "recall": 0.3333333333333333,
+        "latency_ms": 11.6
+      },
+      "answer": "为您推荐以下菜品：\n1. 鸡蛋羹\n2. 麻婆豆腐\n3. 凉拌豆腐\n\n还有其他 1 道菜品可供选择。",
+      "latency_ms": 64582.4,
+      "generation": {
+        "faithfulness": 0.75,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 0.3333,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q014",
+      "query": "有什么简单的汤可以做",
+      "category": "category_recommend",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "汤面",
+        "羊肉汤",
+        "酸梅汤"
+      ],
+      "retrieval": {
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "latency_ms": 12.4
+      },
+      "answer": "为您推荐以下菜品：\n1. 鸡蛋羹\n2. 汤面\n3. 羊肉汤\n\n还有其他 1 道菜品可供选择。",
+      "latency_ms": 106352.7,
+      "generation": {
+        "faithfulness": 1.0,
+        "answer_relevance": 0.85,
+        "completeness": 0.5,
+        "accuracy": 0.5,
+        "usefulness": 0.5,
+        "overall": 0.5
+      },
+      "e2e": {
+        "dish_accuracy": 0.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q015",
+      "query": "推荐几道水产菜",
+      "category": "category_recommend",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "葱油桂鱼",
+        "鳊鱼炖豆腐",
+        "枝竹羊腩煲"
+      ],
+      "retrieval": {
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "latency_ms": 12.8
+      },
+      "answer": "为您推荐以下菜品：\n1. 葱油桂鱼\n2. 鳊鱼炖豆腐\n3. 烤鱼\n\n还有其他 1 道菜品可供选择。",
+      "latency_ms": 92050.8,
+      "generation": {
+        "faithfulness": 0.75,
+        "answer_relevance": 0.85,
+        "completeness": 0.5,
+        "accuracy": 0.5,
+        "usefulness": 0.5,
+        "overall": 0.5
+      },
+      "e2e": {
+        "dish_accuracy": 0.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q016",
+      "query": "早餐吃什么好",
+      "category": "category_recommend",
+      "error": null,
+      "retrieved_doc_names": [
+        "燕麦鸡蛋饼",
+        "鸡蛋羹",
+        "皮蛋瘦肉粥"
+      ],
+      "retrieval": {
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "latency_ms": 11.9
+      },
+      "answer": "为您推荐以下菜品：\n1. 燕麦鸡蛋饼\n2. 牛奶燕麦",
+      "latency_ms": 79437.6,
+      "generation": {
+        "faithfulness": 1.0,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 0.3333,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q017",
+      "query": "推荐几个甜品",
+      "category": "category_recommend",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "雪花酥",
+        "百香果橙子特调",
+        "芋泥雪媚娘"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.2960819109658652,
+        "precision": 0.25,
+        "recall": 0.3333333333333333,
+        "latency_ms": 11.1
+      },
+      "answer": "为您推荐以下菜品：\n1. 雪花酥\n2. 芋泥雪媚娘\n3. 英式司康",
+      "latency_ms": 88654.0,
+      "generation": {
+        "faithfulness": 0.0,
+        "answer_relevance": 0.85,
+        "completeness": 0.5,
+        "accuracy": 0.5,
+        "usefulness": 0.5,
+        "overall": 0.5
+      },
+      "e2e": {
+        "dish_accuracy": 0.3333,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q018",
+      "query": "有什么好喝的饮品",
+      "category": "category_recommend",
+      "error": "The read operation timed out",
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "菠萝咖啡特调",
+        "奶茶",
+        "长岛冰茶"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.23463936301137822,
+        "precision": 0.25,
+        "recall": 0.3333333333333333,
+        "latency_ms": 12.7
+      }
+    },
+    {
+      "id": "q019",
+      "query": "红烧肉的做法和热量",
+      "category": "multi_intent",
+      "error": null,
+      "retrieved_doc_names": [
+        "简易红烧肉",
+        "鸡蛋羹",
+        "南派红烧肉"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.5855700749881525,
+        "precision": 0.6666666666666666,
+        "recall": 0.5,
+        "latency_ms": 9.9
+      },
+      "answer": "## 红烧肉的做法与热量\n\n### 菜品介绍\n红烧肉是一道经典的中式菜肴，以其肥而不腻、色泽红亮、味道醇厚而深受人们喜爱。这道简易红烧肉做法简单，适合新手尝试，配米饭食用尤为美味。\n\n### 所需食材\n- 猪五花肉：约 3~4 斤\n- 姜： 6 片\n- 冰糖：15 克\n- 生抽：10ml\n- 老抽：15ml\n- 料酒：5ml\n- 开水：600ml-900ml\n- 香叶：3 片\n- 八角：2 个\n- 盐：2-3g\n- 鹌鹑蛋（可选）：0-2 个\n- 豆皮（可选）：0-80g\n- 葱（可选）：适量\n\n### 制作步骤\n1. **原材料准备**：将猪五花肉切成大块，约 4.5cm 见方，冷冻半小时至一小时以便于切割。豆皮切成 2cm 宽的条。生姜切片，每片厚度约 3mm。水烧开。鹌鹑蛋煮熟后用叉子或牙签扎孔，以便入味。葱白切成小段。\n2. **去腥**：在冷水中放入切好的五花肉，加入料酒和葱姜，煮 15 分钟以去除血腥味。\n3. **煎五花肉**：锅中加入两片生姜提味，开中小火后加入五花肉，不需要放食用油，每块五花肉煎至六个面都煎出油即可。\n4. **炒糖色**：将煎出的油倒出备用，并将五花肉推至一边，加入 15g 冰糖，翻炒至冰糖融化。\n5. **调味炖煮**：融化后的冰糖与五花肉炒至融合上色，加入生抽、老抽、料酒，翻炒均匀。加入烧好的开水炖煮 40 分钟，并放入生姜、香叶、八角。\n6. **加入鹌鹑蛋和豆皮**：盖上锅盖煮至沸腾后，加入煮好扎好孔的鹌鹑蛋和豆皮，开中小火，等待 40 分钟。\n7. **收汁**：打开锅盖，待汤汁快没有的时候开大火收汁，注意不要收干。\n8. **调味出锅**：加入 2-3g 盐，翻炒一下，就可以出锅了。\n\n### 制作技巧\n- 切五花肉时，冷冻一下更容易切割。\n- 煎五花肉时，不需要放油，因为五花肉本身会出油。\n- 炖煮时间根据五花肉的大小和刀工来调整。\n- 收汁时注意火候，避免烧焦。\n\n### 热量估算\n红烧肉的热量取决于具体的食材和烹饪方法。以下是根据食谱提供的估算：\n\n- 猪五花肉：每100克五花肉大约含有约200千卡热量，因此2斤五花肉大约含有2000千卡热量。\n- 油脂：100-150ml油大约含有900-1350千卡热量。\n- 冰糖和白砂糖：每100克糖大约含有约400千卡热量，因此30g糖大约含有120千卡热量。\n- 其他调料（如姜、香叶、八角等）热量较低，可以忽略不计。\n\n**总热量估算：**\n2000千卡（五花肉）+ 900-1350千卡（油）+ 120千卡（糖）= 2920-3370千卡\n\n因此，根据这份食谱，一份南派红烧肉大约含有2920-3370千卡热量。需要注意的是，这只是一个估算值，实际热量可能会因具体食材和烹饪方法的不同而有所差异。",
+      "latency_ms": 120917.9,
+      "generation": {
+        "faithfulness": 0.9333,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 0.5,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q020",
+      "query": "推荐一个简单的菜并告诉我做法",
+      "category": "multi_intent",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "示例菜",
+        "杀猪菜",
+        "炒青菜"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.25,
+        "ndcg": 0.20210734650054757,
+        "precision": 0.25,
+        "recall": 0.3333333333333333,
+        "latency_ms": 11.3
+      },
+      "answer": "为您推荐以下菜品：\n1. 鸡蛋羹\n2. 炒青菜",
+      "latency_ms": 93745.0,
+      "generation": {
+        "faithfulness": 1.0,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 0.3333,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": false,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q021",
+      "query": "宫保鸡丁和辣子鸡哪个更简单",
+      "category": "multi_intent",
+      "error": "The read operation timed out",
+      "retrieved_doc_names": [
+        "宫保鸡丁",
+        "鸡蛋羹"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "precision": 0.5,
+        "recall": 0.5,
+        "latency_ms": 11.3
+      }
+    },
+    {
+      "id": "q022",
+      "query": "西红柿炒鸡蛋和地三鲜的做法分别是什么",
+      "category": "multi_intent",
+      "error": null,
+      "retrieved_doc_names": [
+        "西红柿炒鸡蛋",
+        "鸡蛋羹",
+        "西葫芦炒鸡蛋"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "latency_ms": 10.1
+      },
+      "answer": "### 西红柿炒鸡蛋的做法\n\n西红柿炒鸡蛋是一道简单易学的家常菜，以其鲜美的口感和丰富的营养深受人们喜爱。以下是制作步骤：\n\n**所需食材**：\n- 西红柿：1个（约180g）\n- 鸡蛋：1.5个（根据人数调整）\n- 食用油：4ml/个鸡蛋\n- 盐：1.5-2g/份\n- 糖：可选，0-2g/份\n- 葱花：可选，0-10g/份\n\n**制作步骤**：\n1. 准备材料：西红柿洗净，去蒂，切成边长不超过4cm的小块。鸡蛋打入碗中，加入1g盐，搅拌均匀。\n2. 热锅加油：在锅中加入适量的食用油，油热后倒入鸡蛋液。\n3. 炒鸡蛋：翻炒至鸡蛋结为固体且颜色微微发黄，即为半熟鸡蛋，然后关火，将鸡蛋盛出。\n4. 炒西红柿：重新开火，加入西红柿块，用锅铲拍打并翻炒20秒，或至西红柿软烂。\n5. 加入鸡蛋：将之前炒好的半熟鸡蛋倒回锅中，翻炒均匀。\n6. 调味：根据口味加入剩余的盐、糖（可选）和葱花（可选），翻炒均匀。\n7. 出锅：关火，将西红柿炒鸡蛋盛出装盘。\n\n**制作技巧**：\n- 鸡蛋液中加入少许醋可以去除腥味，使鸡蛋更蓬松。\n- 炒西红柿时可以加入一些番茄酱和清水，增加汤汁。\n- 根据个人口味，可以选择是否加入葱花增加香气。\n\n### 地三鲜的做法\n\n地三鲜是一道经典的东北家常菜，以茄子、土豆和尖椒为主料，口感丰富，色泽诱人。以下是制作步骤：\n\n**所需食材**：\n- 茄子 100g\n- 土豆 150g\n- 尖椒 3-4 个\n- 葱 3g\n- 姜 10g\n- 蒜 10g\n- 豆瓣酱 20ml\n- 生抽 10ml\n- 盐 8g\n- 糖 10g\n- 淀粉 20g\n- 油 适量\n\n**制作步骤**：\n1. 准备食材：将茄子、土豆、尖椒洗净，茄子、土豆切成15g的小块，尖椒切块。葱切小段，姜蒜切末。\n2. 煎炸土豆：热锅加入25ml油，放入土豆块，煎炸大约3分钟，待其到大约8分熟，显示金黄色，捞出备用。\n3. 煎炸茄子：锅中留油，加入茄子块，煎炸大约40秒，待其到大约7分熟，显示金黄色，捞出备用。\n4. 爆香调料：锅中留少量油，加入葱、姜、蒜末爆香。\n5. 加入豆瓣酱：放入豆瓣酱，炒出红油。\n6. 调味：加入生抽、盐、糖调味。\n7. 加入土豆和尖椒：放入之前煎炸好的土豆块和尖椒块，翻炒均匀。\n8. 加水勾芡：加入200ml水和20g淀粉，待水开后，汤减少一半时，关火盛盘。\n\n**制作技巧**：\n- 土豆和茄子在煎炸时不要煎炸过度，以免口感变差。\n- 豆瓣酱的用量可以根据个人口味调整，喜欢辣的可以适量增加。\n- 淀粉勾芡可以使汤汁更加浓稠，提升菜肴的口感。",
+      "latency_ms": 118433.7,
+      "generation": {
+        "faithfulness": 0.75,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 1.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q023",
+      "query": "做一道荤菜一道素菜搭配",
+      "category": "multi_intent",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "素炒豆角",
+        "尖椒炒牛肉",
+        "宫保鸡丁"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.25,
+        "ndcg": 0.2640681225725909,
+        "precision": 0.25,
+        "recall": 0.5,
+        "latency_ms": 10.4
+      },
+      "answer": "### 荤素搭配菜品推荐\n\n为了满足您的需求，我为您推荐以下荤素搭配的菜品：\n\n#### 荤菜推荐\n1. **鸡蛋羹**：简单快捷，口感嫩滑，营养丰富，适合作为早餐或正餐。\n2. **麻婆豆腐**：麻辣鲜香，豆腐嫩滑，是一道经典川菜。\n3. **土豆炖排骨**：排骨肉质鲜嫩，土豆软糯，营养均衡。\n\n#### 素菜推荐\n1. **素炒豆角**：清脆可口，营养丰富，是一道家常素菜。\n2. **麻婆豆腐**：虽然也是荤菜，但这里推荐作为素菜搭配，以增加菜品的多样性。\n\n#### 菜品制作详情 - 鸡蛋羹\n\n以下为鸡蛋羹的具体制作步骤：\n\n**所需食材**：\n- 鸡蛋 2 个\n- 食用盐 3g\n- 香油（或芝麻油） 2-4ml\n- 生抽 / 味极鲜 8ml\n- 白醋（或料酒） 2ml（可选）\n- 70 度纯净水 适量\n\n**制作步骤**：\n1. 打散鸡蛋，加入食盐，搅拌均匀。\n2. 加入白醋或料酒去腥，如果不喜欢酸味可以省略。\n3. 加入鸡蛋体积 1-1.5 倍的 70 度纯净水，继续搅拌均匀。\n4. 可选步骤：过滤蛋液，去除浮沫。\n5. 蒸煮：水烧开后，将盛有鸡蛋液的碗放入锅中，盖上盖子，倒扣一个有凹槽的铁碟子或使用保鲜膜。\n6. 中火蒸制 10 分钟，然后关火再闷上 5 分钟。\n7. 出锅后，加入香油和生抽调味即可享用。\n\n希望这些建议能够帮助您制作出美味的荤素搭配菜品！",
+      "latency_ms": 81836.9,
+      "generation": {
+        "faithfulness": 0.6667,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 0.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": true
+        }
+      }
+    },
+    {
+      "id": "q024",
+      "query": "糖醋排骨和糖醋里脊有什么区别",
+      "category": "multi_intent",
+      "error": null,
+      "retrieved_doc_names": [
+        "糖醋里脊",
+        "鸡蛋羹",
+        "糖醋排骨"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.9197207891481876,
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "latency_ms": 11.3
+      },
+      "answer": "糖醋排骨和糖醋里脊虽然都是经典的糖醋类菜肴，但它们在原料、口感和烹饪方法上存在一些区别：\n\n1. **原料不同**：\n   - 糖醋里脊的主要原料是猪里脊肉，肉质细嫩，脂肪含量较低。\n   - 糖醋排骨的主要原料是排骨，肉质较为粗糙，脂肪含量较高。\n\n2. **口感不同**：\n   - 糖醋里脊由于使用里脊肉，口感较为细嫩，炸制后外酥里嫩。\n   - 糖醋排骨由于使用排骨，口感较为酥脆，外皮炸得酥脆，肉质则较为紧实。\n\n3. **烹饪方法不同**：\n   - 糖醋里脊的烹饪方法较为复杂，需要腌制、裹粉、炸制、裹酱等多个步骤。\n   - 糖醋排骨的烹饪方法相对简单，主要是炸制和炒制。\n\n4. **调味料不同**：\n   - 糖醋里脊的调味料包括醋、白糖、淀粉、鸡蛋、生抽、料酒、蚝油、番茄酱、白胡椒粉和盐等。\n   - 糖醋排骨的调味料包括白砂糖、食用油、生抽、蚝油、老抽、鸡精、姜片、芝麻、番茄酱、香醋和五香粉等。\n\n总的来说，糖醋里脊和糖醋排骨在原料、口感和烹饪方法上存在一些差异，但都以其独特的酸甜口味深受大众喜爱。您可以根据个人口味和喜好选择其中一种尝试制作。",
+      "latency_ms": 285562.9,
+      "generation": {
+        "faithfulness": 1.0,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 1.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q025",
+      "query": "简单好做的菜",
+      "category": "vague",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "示例菜",
+        "炒青菜",
+        "杀猪菜"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.23463936301137822,
+        "precision": 0.25,
+        "recall": 0.3333333333333333,
+        "latency_ms": 12.5
+      },
+      "answer": "为您推荐以下菜品：\n1. 鸡蛋羹\n2. 炒青菜",
+      "latency_ms": 64378.9,
+      "generation": {
+        "faithfulness": 1.0,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 0.3333,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": false,
+          "category": true
+        }
+      }
+    },
+    {
+      "id": "q026",
+      "query": "有什么好吃的",
+      "category": "vague",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "麻婆豆腐",
+        "台式卤肉饭",
+        "麻辣减脂荞麦面"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.0,
+        "recall": 1.0,
+        "latency_ms": 15.8
+      },
+      "answer": "为您推荐以下菜品：\n1. 鸡蛋羹\n2. 麻婆豆腐\n3. 台式卤肉饭\n\n还有其他 1 道菜品可供选择。",
+      "latency_ms": 141347.2,
+      "generation": {
+        "faithfulness": 1.0,
+        "answer_relevance": 0.85,
+        "completeness": 0.5,
+        "accuracy": 0.5,
+        "usefulness": 0.5,
+        "overall": 0.5
+      },
+      "e2e": {
+        "dish_accuracy": 1.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": true
+        }
+      }
+    },
+    {
+      "id": "q027",
+      "query": "想吃点清淡的",
+      "category": "vague",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "水油焖蔬菜",
+        "炒滑蛋",
+        "速冻馄饨"
+      ],
+      "retrieval": {
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "latency_ms": 12.2
+      },
+      "answer": "为您推荐以下菜品：\n1. 鸡蛋羹\n2. 水油焖蔬菜\n3. 炒滑蛋\n\n还有其他 1 道菜品可供选择。",
+      "latency_ms": 106908.9,
+      "generation": {
+        "faithfulness": 1.0,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 0.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": true
+        }
+      }
+    },
+    {
+      "id": "q028",
+      "query": "做点甜的",
+      "category": "vague",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "玛格丽特饼干",
+        "炒滑蛋",
+        "英式司康"
+      ],
+      "retrieval": {
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "latency_ms": 11.9
+      },
+      "answer": "为您推荐以下菜品：\n1. 鸡蛋羹\n2. 玛格丽特饼干\n3. 炒滑蛋\n\n还有其他 1 道菜品可供选择。",
+      "latency_ms": 82693.4,
+      "generation": {
+        "faithfulness": 0.75,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 0.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": false
+        }
+      }
+    },
+    {
+      "id": "q029",
+      "query": "适合新手的菜",
+      "category": "vague",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "玉米排骨汤",
+        "土豆炖排骨",
+        "糖醋鲤鱼"
+      ],
+      "retrieval": {
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "latency_ms": 11.1
+      },
+      "answer": "为您推荐以下菜品：\n1. 鸡蛋羹\n2. 玉米排骨汤\n3. 土豆炖排骨\n\n还有其他 1 道菜品可供选择。",
+      "latency_ms": 80742.5,
+      "generation": {
+        "faithfulness": 1.0,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 0.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": false,
+          "category": true
+        }
+      }
+    },
+    {
+      "id": "q030",
+      "query": "下饭的菜",
+      "category": "vague",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "鱼香茄子",
+        "土豆炖排骨",
+        "酱牛肉"
+      ],
+      "retrieval": {
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "latency_ms": 11.3
+      },
+      "answer": "为您推荐以下菜品：\n1. 鸡蛋羹\n2. 鱼香茄子\n3. 土豆炖排骨\n\n还有其他 1 道菜品可供选择。",
+      "latency_ms": 119895.3,
+      "generation": {
+        "faithfulness": 1.0,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 0.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": true
+        }
+      }
+    },
+    {
+      "id": "q031",
+      "query": "500g等于多少斤",
+      "category": "tool_required",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "半成品意面",
+        "炸薯条",
+        "腊八粥"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.0,
+        "recall": 1.0,
+        "latency_ms": 12.6
+      },
+      "answer": "500克等于1斤。在中国传统计量单位中，1斤等于500克。这是常用的换算关系，适用于大多数食品和日常物品的重量转换。",
+      "latency_ms": 180673.3,
+      "generation": {
+        "faithfulness": 0.5,
+        "answer_relevance": 1.0,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 1.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": true
+        }
+      }
+    },
+    {
+      "id": "q032",
+      "query": "红烧肉的热量是多少",
+      "category": "tool_required",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "徽派红烧肉",
+        "南派红烧肉"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.44149241373678083,
+        "precision": 0.6666666666666666,
+        "recall": 0.5,
+        "latency_ms": 11.2
+      },
+      "answer": "根据提供的徽派红烧肉食谱信息，我们可以估算每份红烧肉的大致热量。以下是估算的依据：\n\n- **五花肉**：每份食谱中包含300克五花肉。根据一般情况，五花肉的热量大约在每100克150-200卡路里之间。因此，300克五花肉的热量大约在450-600卡路里。\n\n- **白砂糖**：每份食谱中包含100克白砂糖。白砂糖的热量大约为每100克380卡路里，所以100克白砂糖的热量大约为380卡路里。\n\n- **食用油**：每份食谱中包含200克食用油。食用油的热量大约为每100克900卡路里，因此200克食用油的热量大约为1800卡路里。\n\n- **调味品**：生抽、蚝油、老抽等调味品的热量相对较低，通常可以忽略不计。\n\n**热量估算：**\n\n- 五花肉：450-600卡路里\n- 白砂糖：380卡路里\n- 食用油：1800卡路里\n\n**总热量估算：**\n\n450-600（五花肉）+ 380（白砂糖）+ 1800（食用油）= 约2250-2380卡路里\n\n因此，根据这个食谱，每份红烧肉大约含有2250-2380卡路里。需要注意的是，这个估算值仅供参考，实际热量可能会因具体食材和烹饪方法的不同而有所差异。\n\n**根据现有食谱信息无法确定：**\n- 具体食材的精确热量值（如五花肉、白砂糖、食用油的精确卡路里含量）\n- 调味品的具体热量贡献\n- 整道菜的总热量，因为其他配料的热量未在食谱中详细列出。",
+      "latency_ms": 488345.0,
+      "generation": {
+        "faithfulness": 0.8889,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 0.25,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": true
+        }
+      }
+    },
+    {
+      "id": "q033",
+      "query": "没有料酒用什么代替",
+      "category": "tool_required",
+      "error": "The read operation timed out",
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "酒酿醪糟",
+        "长岛冰茶",
+        "糖醋汁"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.0,
+        "recall": 1.0,
+        "latency_ms": 10.4
+      }
+    },
+    {
+      "id": "q034",
+      "query": "200ml油等于多少克",
+      "category": "tool_required",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "简易版炒糖色",
+        "葱油",
+        "炒意大利面"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.0,
+        "recall": 1.0,
+        "latency_ms": 11.8
+      },
+      "answer": "根据提供的参考文档，我们可以确认以下信息：\n\n- 在文档2“葱油的做法”中，提到使用200g的油来制作葱油。这表明在制作葱油时，200毫升的油等于200克。\n\n对于其他类型的油，文档中没有提供具体的密度信息。因此，以下声明缺乏文档支持：\n\n- 油的密度是否为1克/毫升。\n- 体积和重量在大多数液体中是否相等。\n- 不同类型油的密度是否略有不同。\n- 油的密度是否因油的种类和温度而异。\n\n结论：\n在大多数情况下，200毫升的油等于200克，这一换算适用于植物油和动物油。然而，根据现有食谱信息，无法确定不同类型油的具体密度差异。",
+      "latency_ms": 177493.8,
+      "generation": {
+        "faithfulness": 0.2222,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 1.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": true
+        }
+      }
+    },
+    {
+      "id": "q035",
+      "query": "一勺盐大概多少克",
+      "category": "tool_required",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "生汆丸子汤",
+        "蒸水蛋"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.0,
+        "recall": 1.0,
+        "latency_ms": 12.5
+      },
+      "answer": "一勺盐大概在3克左右。根据您提供的食谱信息，在制作鸡蛋羹时，每份食谱中建议的盐量是3克。这个量适用于1人的份量。当然，具体的盐量可能会根据个人口味和食谱要求有所不同，但通常情况下，一勺盐的重量大致在这个范围内。",
+      "latency_ms": 118737.3,
+      "generation": {
+        "faithfulness": 1.0,
+        "answer_relevance": 0.85,
+        "completeness": 0.5,
+        "accuracy": 0.5,
+        "usefulness": 0.5,
+        "overall": 0.5
+      },
+      "e2e": {
+        "dish_accuracy": 1.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": true
+        }
+      }
+    },
+    {
+      "id": "q036",
+      "query": "宫爆鸡丁怎么做",
+      "category": "edge_case",
+      "error": "The read operation timed out",
+      "retrieved_doc_names": [
+        "宫保鸡丁",
+        "鸡蛋羹"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "latency_ms": 14.6
+      }
+    },
+    {
+      "id": "q037",
+      "query": "意大利面的做法",
+      "category": "edge_case",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "炒意大利面",
+        "半成品意面",
+        "意式肉酱面"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6509209298071326,
+        "precision": 0.5,
+        "recall": 1.0,
+        "latency_ms": 9.5
+      },
+      "answer": "## 🥘 菜品介绍\n炒意大利面是一道简单快捷的主食，口感软糯爽口，非常适合忙碌的日常。这道菜的烹饪难度中等，适合有一定烹饪经验的初学者尝试。\n\n## 🛒 所需食材\n- 意大利面 50 克/人\n- 肥牛片 5 片/人\n- 番茄酱/黑胡椒酱 10 克/人\n- 菜籽油 5 毫升/50 克意面\n- 食用盐 2 克/人\n\n## 👨‍🍳 制作步骤\n1. **煮面**：在锅中加入 250 毫升水，待水烧开后，下入意大利面，中火煮 15-20 分钟。期间可以尝一下面条的硬度，确保中心部分不再硬，如果还有硬心，需要继续煮。\n2. **准备配料**：肥牛片切成适当大小，番茄酱或黑胡椒酱准备好。\n3. **炒面**：将煮好的面条捞出，盛入盘中备用。在锅中倒入菜籽油，待油温中热后，下入面条翻炒 1 分钟。\n4. **加入配料**：向锅中加入番茄酱或黑胡椒酱、肥牛片和食盐，继续翻炒 1 分钟。\n5. **出锅**：翻炒均匀后，即可出锅装盘。\n\n## 💡 制作技巧\n- 煮面时，可以在水中加入少量盐，这样可以使面条更加劲道。\n- 炒面时，火不宜太大，以免面条烧焦。\n- 根据个人口味，可以适量调整番茄酱或黑胡椒酱的用量。",
+      "latency_ms": 166016.6,
+      "generation": {
+        "faithfulness": 0.6667,
+        "answer_relevance": 0.85,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 0.5,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": true
+        }
+      }
+    },
+    {
+      "id": "q038",
+      "query": "怎么做手术",
+      "category": "edge_case",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "蒸卤面",
+        "示例菜",
+        "皮蛋瘦肉粥"
+      ],
+      "retrieval": {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.0,
+        "recall": 1.0,
+        "latency_ms": 13.6
+      },
+      "answer": "很抱歉，但根据您提供的食谱信息，我无法回答关于如何做手术的问题。食谱信息主要涉及烹饪和制作食物的步骤，并不包含医疗或手术相关的知识。\n\n如果您需要关于如何做手术的信息，建议您咨询专业的医疗人员或查阅医学资料。根据现有食谱信息，无法确定手术的具体步骤和操作细节。\n\n如果您有关于烹饪或食谱的任何问题，例如如何制作鸡蛋羹、草莓冰淇淋、皮蛋瘦肉粥或麻婆豆腐，我会很乐意为您提供帮助。以下是一些食谱的简要信息：\n\n- **鸡蛋羹**：这是一道简单快捷的菜肴，制作时长约为15分钟。主要原料包括鸡蛋、食用盐、香油等，制作过程中需要打散鸡蛋、加入盐、加入适量的水，然后蒸煮至凝固。\n\n- **草莓冰淇淋**：这是一道简单但美味的冰淇淋，不需要搅拌。主要原料包括加糖炼乳、草莓、重奶油等，制作过程中需要制作草莓糖浆和冰淇淋底料，然后将两者混合并冷冻。\n\n- **皮蛋瘦肉粥**：这是一道营养丰富的粥品，制作难度适中。主要原料包括大米、瘦肉、皮蛋、生姜等，制作过程中需要将大米、瘦肉、皮蛋等食材煮熟，然后加入适量的调料。\n\n- **麻婆豆腐**：这是一道富有特色的川菜，制作难度较高。主要原料包括内脂豆腐、咸鸭蛋、五花肉、小米辣等，制作过程中需要炒制肉末、豆腐，并加入适量的调料。\n\n如果您对以上食谱有更详细的问题，欢迎继续提问。",
+      "latency_ms": 476908.2,
+      "generation": {
+        "faithfulness": 0.5,
+        "answer_relevance": 0.85,
+        "completeness": 0.5,
+        "accuracy": 0.5,
+        "usefulness": 0.5,
+        "overall": 0.5
+      },
+      "e2e": {
+        "dish_accuracy": 1.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": true
+        }
+      }
+    },
+    {
+      "id": "q039",
+      "query": "鸡蛋",
+      "category": "edge_case",
+      "error": null,
+      "retrieved_doc_names": [
+        "温泉蛋",
+        "炒滑蛋",
+        "牛奶燕麦",
+        "洋葱炒鸡蛋",
+        "微波炉荷包蛋"
+      ],
+      "retrieval": {
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "latency_ms": 15.3
+      },
+      "answer": "为您推荐以下菜品：\n1. 温泉蛋\n2. 炒滑蛋\n3. 牛奶燕麦\n\n还有其他 2 道菜品可供选择。",
+      "latency_ms": 98344.7,
+      "generation": {
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 0.0,
+        "component_coverage": {
+          "ingredients": false,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": true
+        }
+      }
+    },
+    {
+      "id": "q040",
+      "query": "辣的",
+      "category": "edge_case",
+      "error": null,
+      "retrieved_doc_names": [
+        "鸡蛋羹",
+        "宫保鸡丁",
+        "热干面",
+        "炒河粉"
+      ],
+      "retrieval": {
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "latency_ms": 13.7
+      },
+      "answer": "为您推荐以下菜品：\n1. 鸡蛋羹\n2. 宫保鸡丁\n3. 热干面\n\n还有其他 1 道菜品可供选择。",
+      "latency_ms": 148452.6,
+      "generation": {
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7,
+        "completeness": 0.8,
+        "accuracy": 0.9,
+        "usefulness": 0.7,
+        "overall": 0.8
+      },
+      "e2e": {
+        "dish_accuracy": 0.0,
+        "component_coverage": {
+          "ingredients": true,
+          "has_steps": true,
+          "mentions_difficulty": true,
+          "category": true
+        }
+      }
+    }
+  ],
+  "aggregates": {
+    "overall": {
+      "retrieval.hit_rate": {
+        "mean": 0.7429,
+        "median": 1.0,
+        "p5": 0.0,
+        "p25": 0.5,
+        "p75": 1.0,
+        "p95": 1.0,
+        "min": 0.0,
+        "max": 1.0,
+        "std": 0.4371,
+        "count": 35
+      },
+      "retrieval.mrr": {
+        "mean": 0.5429,
+        "median": 0.5,
+        "p5": 0.0,
+        "p25": 0.125,
+        "p75": 1.0,
+        "p95": 1.0,
+        "min": 0.0,
+        "max": 1.0,
+        "std": 0.4104,
+        "count": 35
+      },
+      "retrieval.ndcg": {
+        "mean": 0.5276,
+        "median": 0.6131,
+        "p5": 0.0,
+        "p25": 0.1011,
+        "p75": 1.0,
+        "p95": 1.0,
+        "min": 0.0,
+        "max": 1.0,
+        "std": 0.3997,
+        "count": 35
+      },
+      "retrieval.precision": {
+        "mean": 0.231,
+        "median": 0.25,
+        "p5": 0.0,
+        "p25": 0.0,
+        "p75": 0.3333,
+        "p95": 0.6667,
+        "min": 0.0,
+        "max": 0.6667,
+        "std": 0.2219,
+        "count": 35
+      },
+      "retrieval.recall": {
+        "mean": 0.6095,
+        "median": 1.0,
+        "p5": 0.0,
+        "p25": 0.1667,
+        "p75": 1.0,
+        "p95": 1.0,
+        "min": 0.0,
+        "max": 1.0,
+        "std": 0.429,
+        "count": 35
+      },
+      "generation.faithfulness": {
+        "mean": 0.8514,
+        "median": 0.9375,
+        "p5": 0.4167,
+        "p25": 0.75,
+        "p75": 1.0,
+        "p95": 1.0,
+        "min": 0.0,
+        "max": 1.0,
+        "std": 0.2319,
+        "count": 35
+      },
+      "generation.answer_relevance": {
+        "mean": 0.8457,
+        "median": 0.85,
+        "p5": 0.805,
+        "p25": 0.85,
+        "p75": 0.85,
+        "p95": 0.85,
+        "min": 0.7,
+        "max": 1.0,
+        "std": 0.0437,
+        "count": 35
+      },
+      "generation.completeness": {
+        "mean": 0.7486,
+        "median": 0.8,
+        "p5": 0.5,
+        "p25": 0.8,
+        "p75": 0.8,
+        "p95": 0.8,
+        "min": 0.5,
+        "max": 0.8,
+        "std": 0.1131,
+        "count": 35
+      },
+      "generation.accuracy": {
+        "mean": 0.8314,
+        "median": 0.9,
+        "p5": 0.5,
+        "p25": 0.9,
+        "p75": 0.9,
+        "p95": 0.9,
+        "min": 0.5,
+        "max": 0.9,
+        "std": 0.1508,
+        "count": 35
+      },
+      "generation.usefulness": {
+        "mean": 0.6657,
+        "median": 0.7,
+        "p5": 0.5,
+        "p25": 0.7,
+        "p75": 0.7,
+        "p95": 0.7,
+        "min": 0.5,
+        "max": 0.7,
+        "std": 0.0754,
+        "count": 35
+      },
+      "e2e.dish_accuracy": {
+        "mean": 0.5976,
+        "median": 1.0,
+        "p5": 0.0,
+        "p25": 0.125,
+        "p75": 1.0,
+        "p95": 1.0,
+        "min": 0.0,
+        "max": 1.0,
+        "std": 0.4348,
+        "count": 35
+      },
+      "latency_ms": {
+        "mean": 185808.7143,
+        "median": 120917.9,
+        "p5": 74981.04,
+        "p25": 92897.9,
+        "p75": 197816.05,
+        "p95": 485095.25,
+        "min": 64378.9,
+        "max": 716835.6,
+        "std": 145260.8721,
+        "count": 35
+      }
+    },
+    "by_category": {
+      "simple_lookup": {
+        "retrieval.hit_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "p5": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "std": 0.0,
+          "count": 11
+        },
+        "retrieval.mrr": {
+          "mean": 0.7576,
+          "median": 1.0,
+          "p5": 0.4167,
+          "p25": 0.5,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.3333,
+          "max": 1.0,
+          "std": 0.2693,
+          "count": 11
+        },
+        "retrieval.ndcg": {
+          "mean": 0.8203,
+          "median": 1.0,
+          "p5": 0.5655,
+          "p25": 0.6309,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.5,
+          "max": 1.0,
+          "std": 0.2,
+          "count": 11
+        },
+        "retrieval.precision": {
+          "mean": 0.3636,
+          "median": 0.3333,
+          "p5": 0.25,
+          "p25": 0.25,
+          "p75": 0.5,
+          "p95": 0.5,
+          "min": 0.25,
+          "max": 0.5,
+          "std": 0.1082,
+          "count": 11
+        },
+        "retrieval.recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "p5": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "std": 0.0,
+          "count": 11
+        },
+        "generation.faithfulness": {
+          "mean": 0.9474,
+          "median": 0.9375,
+          "p5": 0.8676,
+          "p25": 0.9129,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.8462,
+          "max": 1.0,
+          "std": 0.0527,
+          "count": 11
+        },
+        "generation.answer_relevance": {
+          "mean": 0.85,
+          "median": 0.85,
+          "p5": 0.85,
+          "p25": 0.85,
+          "p75": 0.85,
+          "p95": 0.85,
+          "min": 0.85,
+          "max": 0.85,
+          "std": 0.0,
+          "count": 11
+        },
+        "generation.completeness": {
+          "mean": 0.8,
+          "median": 0.8,
+          "p5": 0.8,
+          "p25": 0.8,
+          "p75": 0.8,
+          "p95": 0.8,
+          "min": 0.8,
+          "max": 0.8,
+          "std": 0.0,
+          "count": 11
+        },
+        "generation.accuracy": {
+          "mean": 0.9,
+          "median": 0.9,
+          "p5": 0.9,
+          "p25": 0.9,
+          "p75": 0.9,
+          "p95": 0.9,
+          "min": 0.9,
+          "max": 0.9,
+          "std": 0.0,
+          "count": 11
+        },
+        "generation.usefulness": {
+          "mean": 0.7,
+          "median": 0.7,
+          "p5": 0.7,
+          "p25": 0.7,
+          "p75": 0.7,
+          "p95": 0.7,
+          "min": 0.7,
+          "max": 0.7,
+          "std": 0.0,
+          "count": 11
+        },
+        "e2e.dish_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "p5": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "std": 0.0,
+          "count": 11
+        },
+        "latency_ms": {
+          "mean": 265526.6727,
+          "median": 205539.7,
+          "p5": 96149.6,
+          "p25": 163716.7,
+          "p75": 278739.75,
+          "p95": 600269.05,
+          "min": 80311.5,
+          "max": 716835.6,
+          "std": 176021.3001,
+          "count": 11
+        }
+      },
+      "category_recommend": {
+        "retrieval.hit_rate": {
+          "mean": 0.4,
+          "median": 0.0,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "std": 0.4899,
+          "count": 5
+        },
+        "retrieval.mrr": {
+          "mean": 0.1667,
+          "median": 0.0,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 0.3333,
+          "p95": 0.4667,
+          "min": 0.0,
+          "max": 0.5,
+          "std": 0.2108,
+          "count": 5
+        },
+        "retrieval.ndcg": {
+          "mean": 0.1061,
+          "median": 0.0,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 0.2346,
+          "p95": 0.2838,
+          "min": 0.0,
+          "max": 0.2961,
+          "std": 0.1314,
+          "count": 5
+        },
+        "retrieval.precision": {
+          "mean": 0.1,
+          "median": 0.0,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 0.25,
+          "p95": 0.25,
+          "min": 0.0,
+          "max": 0.25,
+          "std": 0.1225,
+          "count": 5
+        },
+        "retrieval.recall": {
+          "mean": 0.1333,
+          "median": 0.0,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 0.3333,
+          "p95": 0.3333,
+          "min": 0.0,
+          "max": 0.3333,
+          "std": 0.1633,
+          "count": 5
+        },
+        "generation.faithfulness": {
+          "mean": 0.7,
+          "median": 0.75,
+          "p5": 0.15,
+          "p25": 0.75,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "std": 0.3674,
+          "count": 5
+        },
+        "generation.answer_relevance": {
+          "mean": 0.85,
+          "median": 0.85,
+          "p5": 0.85,
+          "p25": 0.85,
+          "p75": 0.85,
+          "p95": 0.85,
+          "min": 0.85,
+          "max": 0.85,
+          "std": 0.0,
+          "count": 5
+        },
+        "generation.completeness": {
+          "mean": 0.62,
+          "median": 0.5,
+          "p5": 0.5,
+          "p25": 0.5,
+          "p75": 0.8,
+          "p95": 0.8,
+          "min": 0.5,
+          "max": 0.8,
+          "std": 0.147,
+          "count": 5
+        },
+        "generation.accuracy": {
+          "mean": 0.66,
+          "median": 0.5,
+          "p5": 0.5,
+          "p25": 0.5,
+          "p75": 0.9,
+          "p95": 0.9,
+          "min": 0.5,
+          "max": 0.9,
+          "std": 0.196,
+          "count": 5
+        },
+        "generation.usefulness": {
+          "mean": 0.58,
+          "median": 0.5,
+          "p5": 0.5,
+          "p25": 0.5,
+          "p75": 0.7,
+          "p95": 0.7,
+          "min": 0.5,
+          "max": 0.7,
+          "std": 0.098,
+          "count": 5
+        },
+        "e2e.dish_accuracy": {
+          "mean": 0.2,
+          "median": 0.3333,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 0.3333,
+          "p95": 0.3333,
+          "min": 0.0,
+          "max": 0.3333,
+          "std": 0.1633,
+          "count": 5
+        },
+        "latency_ms": {
+          "mean": 86215.5,
+          "median": 88654.0,
+          "p5": 67553.44,
+          "p25": 79437.6,
+          "p75": 92050.8,
+          "p95": 103492.32,
+          "min": 64582.4,
+          "max": 106352.7,
+          "std": 13852.3267,
+          "count": 5
+        }
+      },
+      "multi_intent": {
+        "retrieval.hit_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "p5": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "std": 0.0,
+          "count": 5
+        },
+        "retrieval.mrr": {
+          "mean": 0.7,
+          "median": 1.0,
+          "p5": 0.25,
+          "p25": 0.25,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.25,
+          "max": 1.0,
+          "std": 0.3674,
+          "count": 5
+        },
+        "retrieval.ndcg": {
+          "mean": 0.5169,
+          "median": 0.5856,
+          "p5": 0.2145,
+          "p25": 0.2641,
+          "p75": 0.6131,
+          "p95": 0.8584,
+          "min": 0.2021,
+          "max": 0.9197,
+          "std": 0.2605,
+          "count": 5
+        },
+        "retrieval.precision": {
+          "mean": 0.4333,
+          "median": 0.3333,
+          "p5": 0.25,
+          "p25": 0.25,
+          "p75": 0.6667,
+          "p95": 0.6667,
+          "min": 0.25,
+          "max": 0.6667,
+          "std": 0.1929,
+          "count": 5
+        },
+        "retrieval.recall": {
+          "mean": 0.5667,
+          "median": 0.5,
+          "p5": 0.3667,
+          "p25": 0.5,
+          "p75": 0.5,
+          "p95": 0.9,
+          "min": 0.3333,
+          "max": 1.0,
+          "std": 0.2261,
+          "count": 5
+        },
+        "generation.faithfulness": {
+          "mean": 0.87,
+          "median": 0.9333,
+          "p5": 0.6834,
+          "p25": 0.75,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.6667,
+          "max": 1.0,
+          "std": 0.1368,
+          "count": 5
+        },
+        "generation.answer_relevance": {
+          "mean": 0.85,
+          "median": 0.85,
+          "p5": 0.85,
+          "p25": 0.85,
+          "p75": 0.85,
+          "p95": 0.85,
+          "min": 0.85,
+          "max": 0.85,
+          "std": 0.0,
+          "count": 5
+        },
+        "generation.completeness": {
+          "mean": 0.8,
+          "median": 0.8,
+          "p5": 0.8,
+          "p25": 0.8,
+          "p75": 0.8,
+          "p95": 0.8,
+          "min": 0.8,
+          "max": 0.8,
+          "std": 0.0,
+          "count": 5
+        },
+        "generation.accuracy": {
+          "mean": 0.9,
+          "median": 0.9,
+          "p5": 0.9,
+          "p25": 0.9,
+          "p75": 0.9,
+          "p95": 0.9,
+          "min": 0.9,
+          "max": 0.9,
+          "std": 0.0,
+          "count": 5
+        },
+        "generation.usefulness": {
+          "mean": 0.7,
+          "median": 0.7,
+          "p5": 0.7,
+          "p25": 0.7,
+          "p75": 0.7,
+          "p95": 0.7,
+          "min": 0.7,
+          "max": 0.7,
+          "std": 0.0,
+          "count": 5
+        },
+        "e2e.dish_accuracy": {
+          "mean": 0.5667,
+          "median": 0.5,
+          "p5": 0.0667,
+          "p25": 0.3333,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "std": 0.3887,
+          "count": 5
+        },
+        "latency_ms": {
+          "mean": 140099.28,
+          "median": 118433.7,
+          "p5": 84218.52,
+          "p25": 93745.0,
+          "p75": 120917.9,
+          "p95": 252633.9,
+          "min": 81836.9,
+          "max": 285562.9,
+          "std": 74216.1864,
+          "count": 5
+        }
+      },
+      "vague": {
+        "retrieval.hit_rate": {
+          "mean": 0.3333,
+          "median": 0.0,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 0.75,
+          "p95": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "std": 0.4714,
+          "count": 6
+        },
+        "retrieval.mrr": {
+          "mean": 0.2222,
+          "median": 0.0,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 0.25,
+          "p95": 0.8333,
+          "min": 0.0,
+          "max": 1.0,
+          "std": 0.3685,
+          "count": 6
+        },
+        "retrieval.ndcg": {
+          "mean": 0.2058,
+          "median": 0.0,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 0.176,
+          "p95": 0.8087,
+          "min": 0.0,
+          "max": 1.0,
+          "std": 0.3654,
+          "count": 6
+        },
+        "retrieval.precision": {
+          "mean": 0.0417,
+          "median": 0.0,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "p95": 0.1875,
+          "min": 0.0,
+          "max": 0.25,
+          "std": 0.0932,
+          "count": 6
+        },
+        "retrieval.recall": {
+          "mean": 0.2222,
+          "median": 0.0,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 0.25,
+          "p95": 0.8333,
+          "min": 0.0,
+          "max": 1.0,
+          "std": 0.3685,
+          "count": 6
+        },
+        "generation.faithfulness": {
+          "mean": 0.9583,
+          "median": 1.0,
+          "p5": 0.8125,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.75,
+          "max": 1.0,
+          "std": 0.0932,
+          "count": 6
+        },
+        "generation.answer_relevance": {
+          "mean": 0.85,
+          "median": 0.85,
+          "p5": 0.85,
+          "p25": 0.85,
+          "p75": 0.85,
+          "p95": 0.85,
+          "min": 0.85,
+          "max": 0.85,
+          "std": 0.0,
+          "count": 6
+        },
+        "generation.completeness": {
+          "mean": 0.75,
+          "median": 0.8,
+          "p5": 0.575,
+          "p25": 0.8,
+          "p75": 0.8,
+          "p95": 0.8,
+          "min": 0.5,
+          "max": 0.8,
+          "std": 0.1118,
+          "count": 6
+        },
+        "generation.accuracy": {
+          "mean": 0.8333,
+          "median": 0.9,
+          "p5": 0.6,
+          "p25": 0.9,
+          "p75": 0.9,
+          "p95": 0.9,
+          "min": 0.5,
+          "max": 0.9,
+          "std": 0.1491,
+          "count": 6
+        },
+        "generation.usefulness": {
+          "mean": 0.6667,
+          "median": 0.7,
+          "p5": 0.55,
+          "p25": 0.7,
+          "p75": 0.7,
+          "p95": 0.7,
+          "min": 0.5,
+          "max": 0.7,
+          "std": 0.0745,
+          "count": 6
+        },
+        "e2e.dish_accuracy": {
+          "mean": 0.2222,
+          "median": 0.0,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 0.25,
+          "p95": 0.8333,
+          "min": 0.0,
+          "max": 1.0,
+          "std": 0.3685,
+          "count": 6
+        },
+        "latency_ms": {
+          "mean": 99327.7,
+          "median": 94801.15,
+          "p5": 68469.8,
+          "p25": 81230.225,
+          "p75": 116648.7,
+          "p95": 135984.225,
+          "min": 64378.9,
+          "max": 141347.2,
+          "std": 26107.6852,
+          "count": 6
+        }
+      },
+      "tool_required": {
+        "retrieval.hit_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "p5": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "std": 0.0,
+          "count": 4
+        },
+        "retrieval.mrr": {
+          "mean": 0.875,
+          "median": 1.0,
+          "p5": 0.575,
+          "p25": 0.875,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.5,
+          "max": 1.0,
+          "std": 0.2165,
+          "count": 4
+        },
+        "retrieval.ndcg": {
+          "mean": 0.8604,
+          "median": 1.0,
+          "p5": 0.5253,
+          "p25": 0.8604,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.4415,
+          "max": 1.0,
+          "std": 0.2418,
+          "count": 4
+        },
+        "retrieval.precision": {
+          "mean": 0.1667,
+          "median": 0.0,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 0.1667,
+          "p95": 0.5667,
+          "min": 0.0,
+          "max": 0.6667,
+          "std": 0.2887,
+          "count": 4
+        },
+        "retrieval.recall": {
+          "mean": 0.875,
+          "median": 1.0,
+          "p5": 0.575,
+          "p25": 0.875,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.5,
+          "max": 1.0,
+          "std": 0.2165,
+          "count": 4
+        },
+        "generation.faithfulness": {
+          "mean": 0.6528,
+          "median": 0.6945,
+          "p5": 0.2639,
+          "p25": 0.4305,
+          "p75": 0.9167,
+          "p95": 0.9833,
+          "min": 0.2222,
+          "max": 1.0,
+          "std": 0.3103,
+          "count": 4
+        },
+        "generation.answer_relevance": {
+          "mean": 0.8875,
+          "median": 0.85,
+          "p5": 0.85,
+          "p25": 0.85,
+          "p75": 0.8875,
+          "p95": 0.9775,
+          "min": 0.85,
+          "max": 1.0,
+          "std": 0.065,
+          "count": 4
+        },
+        "generation.completeness": {
+          "mean": 0.725,
+          "median": 0.8,
+          "p5": 0.545,
+          "p25": 0.725,
+          "p75": 0.8,
+          "p95": 0.8,
+          "min": 0.5,
+          "max": 0.8,
+          "std": 0.1299,
+          "count": 4
+        },
+        "generation.accuracy": {
+          "mean": 0.8,
+          "median": 0.9,
+          "p5": 0.56,
+          "p25": 0.8,
+          "p75": 0.9,
+          "p95": 0.9,
+          "min": 0.5,
+          "max": 0.9,
+          "std": 0.1732,
+          "count": 4
+        },
+        "generation.usefulness": {
+          "mean": 0.65,
+          "median": 0.7,
+          "p5": 0.53,
+          "p25": 0.65,
+          "p75": 0.7,
+          "p95": 0.7,
+          "min": 0.5,
+          "max": 0.7,
+          "std": 0.0866,
+          "count": 4
+        },
+        "e2e.dish_accuracy": {
+          "mean": 0.8125,
+          "median": 1.0,
+          "p5": 0.3625,
+          "p25": 0.8125,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.25,
+          "max": 1.0,
+          "std": 0.3248,
+          "count": 4
+        },
+        "latency_ms": {
+          "mean": 241312.35,
+          "median": 179083.55,
+          "p5": 127550.775,
+          "p25": 162804.675,
+          "p75": 257591.225,
+          "p95": 442194.245,
+          "min": 118737.3,
+          "max": 488345.0,
+          "std": 144740.8674,
+          "count": 4
+        }
+      },
+      "edge_case": {
+        "retrieval.hit_rate": {
+          "mean": 0.5,
+          "median": 0.5,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "std": 0.5,
+          "count": 4
+        },
+        "retrieval.mrr": {
+          "mean": 0.375,
+          "median": 0.25,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 0.625,
+          "p95": 0.925,
+          "min": 0.0,
+          "max": 1.0,
+          "std": 0.4146,
+          "count": 4
+        },
+        "retrieval.ndcg": {
+          "mean": 0.4127,
+          "median": 0.3255,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 0.7382,
+          "p95": 0.9476,
+          "min": 0.0,
+          "max": 1.0,
+          "std": 0.4308,
+          "count": 4
+        },
+        "retrieval.precision": {
+          "mean": 0.125,
+          "median": 0.0,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 0.125,
+          "p95": 0.425,
+          "min": 0.0,
+          "max": 0.5,
+          "std": 0.2165,
+          "count": 4
+        },
+        "retrieval.recall": {
+          "mean": 0.5,
+          "median": 0.5,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "std": 0.5,
+          "count": 4
+        },
+        "generation.faithfulness": {
+          "mean": 0.7917,
+          "median": 0.8334,
+          "p5": 0.525,
+          "p25": 0.625,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.5,
+          "max": 1.0,
+          "std": 0.2165,
+          "count": 4
+        },
+        "generation.answer_relevance": {
+          "mean": 0.775,
+          "median": 0.775,
+          "p5": 0.7,
+          "p25": 0.7,
+          "p75": 0.85,
+          "p95": 0.85,
+          "min": 0.7,
+          "max": 0.85,
+          "std": 0.075,
+          "count": 4
+        },
+        "generation.completeness": {
+          "mean": 0.725,
+          "median": 0.8,
+          "p5": 0.545,
+          "p25": 0.725,
+          "p75": 0.8,
+          "p95": 0.8,
+          "min": 0.5,
+          "max": 0.8,
+          "std": 0.1299,
+          "count": 4
+        },
+        "generation.accuracy": {
+          "mean": 0.8,
+          "median": 0.9,
+          "p5": 0.56,
+          "p25": 0.8,
+          "p75": 0.9,
+          "p95": 0.9,
+          "min": 0.5,
+          "max": 0.9,
+          "std": 0.1732,
+          "count": 4
+        },
+        "generation.usefulness": {
+          "mean": 0.65,
+          "median": 0.7,
+          "p5": 0.53,
+          "p25": 0.65,
+          "p75": 0.7,
+          "p95": 0.7,
+          "min": 0.5,
+          "max": 0.7,
+          "std": 0.0866,
+          "count": 4
+        },
+        "e2e.dish_accuracy": {
+          "mean": 0.375,
+          "median": 0.25,
+          "p5": 0.0,
+          "p25": 0.0,
+          "p75": 0.625,
+          "p95": 0.925,
+          "min": 0.0,
+          "max": 1.0,
+          "std": 0.4146,
+          "count": 4
+        },
+        "latency_ms": {
+          "mean": 222430.525,
+          "median": 157234.6,
+          "p5": 105860.885,
+          "p25": 135925.625,
+          "p75": 243739.5,
+          "p95": 430274.46,
+          "min": 98344.7,
+          "max": 476908.2,
+          "std": 149006.2443,
+          "count": 4
+        }
+      }
+    },
+    "self_rag_effectiveness": {
+      "note": "Self-RAG effectiveness requires pipeline instrumentation",
+      "total_queries": 35
+    }
+  }
+}
